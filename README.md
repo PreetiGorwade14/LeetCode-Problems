@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/PreetiGorwade14/LeetCode-Problems/tree/master/0064-minimum-path-sum) |
 | [0486-predict-the-winner](https://github.com/PreetiGorwade14/LeetCode-Problems/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/PreetiGorwade14/LeetCode-Problems/tree/master/0877-stone-game) |
+| [1202-smallest-string-with-swaps](https://github.com/PreetiGorwade14/LeetCode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/PreetiGorwade14/LeetCode-Problems/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/PreetiGorwade14/LeetCode-Problems/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/PreetiGorwade14/LeetCode-Problems/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0299-bulls-and-cows](https://github.com/PreetiGorwade14/LeetCode-Problems/tree/master/0299-bulls-and-cows) |
+| [1202-smallest-string-with-swaps](https://github.com/PreetiGorwade14/LeetCode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/PreetiGorwade14/LeetCode-Problems/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/PreetiGorwade14/LeetCode-Problems/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/PreetiGorwade14/LeetCode-Problems/tree/master/3090-maximum-length-substring-with-two-occurrences) |
@@ -66,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/PreetiGorwade14/LeetCode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/PreetiGorwade14/LeetCode-Problems/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3731-find-missing-elements](https://github.com/PreetiGorwade14/LeetCode-Problems/tree/master/3731-find-missing-elements) |
 ## Enumeration
@@ -81,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0299-bulls-and-cows](https://github.com/PreetiGorwade14/LeetCode-Problems/tree/master/0299-bulls-and-cows) |
+| [1202-smallest-string-with-swaps](https://github.com/PreetiGorwade14/LeetCode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/PreetiGorwade14/LeetCode-Problems/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 ## Counting
 |  |
@@ -128,4 +132,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/PreetiGorwade14/LeetCode-Problems/tree/master/1201-ugly-number-iii) |
+## Depth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/PreetiGorwade14/LeetCode-Problems/tree/master/1202-smallest-string-with-swaps) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/PreetiGorwade14/LeetCode-Problems/tree/master/1202-smallest-string-with-swaps) |
+## Union-Find
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/PreetiGorwade14/LeetCode-Problems/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
