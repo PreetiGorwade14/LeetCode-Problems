@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1201-ugly-number-iii](https://github.com/PreetiGorwade14/LeetCode-Problems/tree/master/1201-ugly-number-iii) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/PreetiGorwade14/LeetCode-Problems/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3875-construct-uniform-parity-array-i](https://github.com/PreetiGorwade14/LeetCode-Problems/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/PreetiGorwade14/LeetCode-Problems/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0299-bulls-and-cows](https://github.com/PreetiGorwade14/LeetCode-Problems/tree/master/0299-bulls-and-cows) |
 | [1202-smallest-string-with-swaps](https://github.com/PreetiGorwade14/LeetCode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/PreetiGorwade14/LeetCode-Problems/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3894-traffic-signal-color](https://github.com/PreetiGorwade14/LeetCode-Problems/tree/master/3894-traffic-signal-color) |
 ## Counting
 |  |
 | ------- |
@@ -144,4 +146,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/PreetiGorwade14/LeetCode-Problems/tree/master/1202-smallest-string-with-swaps) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/PreetiGorwade14/LeetCode-Problems/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
